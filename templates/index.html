@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Cat vs Dog Classifier</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static',filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+
+        <h1>🐾 Cat vs Dog Classifier 🐾</h1>
+
+        <p>Upload an image and let AI classify it.</p>
+
+    </div>
+
+    <div class="card">
+
+        <form action="/predict" method="POST"
+        enctype="multipart/form-data">
+
+            <div class="upload-box">
+
+                <h2>Choose an Image</h2>
+
+                <input type="file"
+                name="image"
+                required>
+
+                <br>
+
+                <button type="submit">
+
+                    Predict
+
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>

@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Windows
+Thumbs.db
+
+# Dataset (Too Large)
+dataset/
+
+# Uploaded Images
+static/uploads/*
+
+# Keep uploads folder
+!static/uploads/.gitkeep
+
+# Model checkpoints (optional)
+model/ModelCheckpoint/
+
+# Python cache
+.pytest_cache/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# Environment variables
+.env
